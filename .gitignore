@@ -1,0 +1,44 @@
+# Compilação Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Diretório de saída
+bin/
+build/
+dist/
+out/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+*.sublime-workspace
+*.sublime-project
+
+# Gradle e Maven
+.gradle/
+.m2/
+target/
+build/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+.gitkeep
+
+# Arquivos temporários
+*.tmp
+*.log
+*.swp
+*.swo
+*~
+
+# RMI Registry files
+registry.lock
+
+# Cores
+.colors/
